@@ -16,7 +16,7 @@ body {
     background:
         linear-gradient(rgba(35, 0, 24, 0.60),
                         rgba(35, 0, 24, 0.80)),
-    url("assets/background.jpg");
+    url("background.jpg");
 
     background-size: cover;
     background-position: center;
